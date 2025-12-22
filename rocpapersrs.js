@@ -21,7 +21,7 @@ function playGame(){
                     ++humanScore;
             }
             else{
-                    console.log("You LOSE!");
+                    console.log(`"You LOSE! ${computerChoice} beats ${humanChoice}."`);
                     ++computerScore;
             }
         }
