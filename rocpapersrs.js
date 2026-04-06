@@ -29,11 +29,7 @@ function playGame(){
 		    computermove.textContent = `The Computer plays ${computerChoice}`;
             }
             else{
-<<<<<<< HEAD
                     console.log(`"You LOSE! ${computerChoice} beats ${humanChoice}."`);
-=======
-                    console.log(`You LOSE! ${computerChoice} beats ${humanChoice}.`);
->>>>>>> rps-ui
                     ++computerScore;
 		    computermove.style.color = "red";
 		    computermove.textContent = `The Computer plays ${computerChoice}`;
